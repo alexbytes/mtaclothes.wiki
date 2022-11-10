@@ -1,4 +1,4 @@
 Home
 
-Male
-Female
+* [[Male clothes|male]]
+* [[Female clothes|female]]
