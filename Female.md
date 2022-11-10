@@ -1,5 +1,5 @@
-* Head
-* [[Torso|Female torso]]
-* Legs
-* Shoes
+* [[Head|female head]]
+* [[Torso|female torso]]
+* [[Legs|female legs]]
+* [[Shoes|female shoes]]
 
