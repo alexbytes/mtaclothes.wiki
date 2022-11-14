@@ -1,4 +1,15 @@
 Clothes gallery
 
-* [[Male clothes|male]]
-* [[Female clothes|female]]
+| Component ID| Part | Gender |
+| --- | --- | --- |
+| 1 | Head |  |
+| 2 | Torso | [[Male\|male torso]]    [[Female\|female torso]] |
+| 3 | Legs | [[Male\|male legs]]    [[Female\|female legs]] |
+| 4 | Shoes | [[Male\|male shoes]]    [[Female\|female shoes]] |
+| 5 | Hair | [[Male\|male hair]]    [[Female\|female hair]] |
+| 6 | Hats | [[Male\|male hats]]    [[Female\|female hats]] |
+| 7 | Glasses | [[Male + Female\|male glasses]] |
+| 8 | Masks | [[Male + Female\|male masks]] |
+| 9 | Bags | [[Male + Female\|male bags]] |
+| 10 | Belts | [[Male + Female\|male belts]] |
+| 11 | Armors | [[Male + Female\|male armor]] |
