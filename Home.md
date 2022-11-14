@@ -8,8 +8,8 @@ Clothes gallery
 | 4 | Shoes | [[Male\|male shoes]]    [[Female\|female shoes]] |
 | 5 | Hair | [[Male\|male hair]]    [[Female\|female hair]] |
 | 6 | Hats | [[Male\|male hats]]    [[Female\|female hats]] |
-| 7 | Glasses | [[Male + Female\|male glasses]] |
-| 8 | Masks | [[Male + Female\|male masks]] |
-| 9 | Bags | [[Male + Female\|male bags]] |
-| 10 | Belts | [[Male + Female\|male belts]] |
-| 11 | Armors | [[Male + Female\|male armor]] |
+| 7 | Glasses | [[Male + Female\|universal glasses]] |
+| 8 | Masks | [[Male + Female\|universal masks]] |
+| 9 | Bags | [[Male + Female\|universal bags]] |
+| 10 | Belts | [[Male + Female\|universal belts]] |
+| 11 | Armors | [[Male + Female\|universal armor]] |
