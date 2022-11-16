@@ -27,7 +27,7 @@
 | **Drawable: 13** |
 | <a href="m_torso_13_1.png"><img src="m_torso_13_1.png" width="25%" /></a><a href="m_torso_13_2.png"><img src="m_torso_13_2.png" width="25%" /></a>
 | **Drawable: 14** |
-| <a href="m_torso_14_1.png"><img src="m_torso_14_1.png" width="25%" /></a>
+| <a href="m_torso_14_1.png"><img src="m_torso_14_1.png" width="25%" /></a><a href="m_torso_14_2.png"><img src="m_torso_14_2.png" width="25%" /></a>
 | **Drawable: 15** |
 | <a href="m_torso_15_1.png"><img src="m_torso_15_1.png" width="25%" /></a>
 | **Drawable: 16** |
