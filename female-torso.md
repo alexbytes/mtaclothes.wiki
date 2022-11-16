@@ -19,7 +19,7 @@
 | **Drawable: 9** |
 | <a href="f_torso_9_1.png"><img src="f_torso_9_1.png" width="25%" /></a><a href="f_torso_9_2.png"><img src="f_torso_9_2.png" width="25%" /></a><a href="f_torso_9_3.png"><img src="f_torso_9_3.png" width="25%" /></a><a href="f_torso_9_4.png"><img src="f_torso_9_4.png" width="25%" /></a><a href="f_torso_9_5.png"><img src="f_torso_9_5.png" width="25%" /></a><a href="f_torso_9_6.png"><img src="f_torso_9_6.png" width="25%" /></a>
 | **Drawable: 10** |
-| <a href="f_torso_10_1.png"><img src="f_torso_10_1.png" width="25%" /></a>
+| <a href="f_torso_10_1.png"><img src="f_torso_10_1.png" width="25%" /></a><a href="f_torso_10_2.png"><img src="f_torso_10_2.png" width="25%" /></a>
 | **Drawable: 11** |
 | <a href="f_torso_11_1.png"><img src="f_torso_11_1.png" width="25%" /></a>
 | **Drawable: 12** |
