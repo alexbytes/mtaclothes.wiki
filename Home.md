@@ -11,5 +11,6 @@ Clothes gallery
 | 7 | Glasses | [[Male + Female\|universal glasses]] |
 | 8 | Masks | [[Male + Female\|universal masks]] |
 | 9 | Bags | [[Male + Female\|universal bags]] |
-| 10 | Belts | [[Male + Female\|universal belts]] |
-| 11 | Armors | [[Male + Female\|universal armor]] |
+| 10 | Armors | [[Male + Female\|universal armor]] |
+| 11 | Belts | [[Male + Female\|universal belts]] |
+| 12 | Extra | [[Male + Female\|universal extra]] |
