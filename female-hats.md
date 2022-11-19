@@ -30,3 +30,5 @@
 | <a href="f_hats_14_1.png"><img src="f_hats_14_1.png" width="25%" /></a>
 | **Drawable: 15** |
 | <a href="f_hats_15_1.png"><img src="f_hats_15_1.png" width="25%" /></a>
+| **Drawable: 16** |
+| <a href="f_hats_16_1.png"><img src="f_hats_16_1.png" width="25%" /></a>
